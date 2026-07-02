@@ -36,6 +36,6 @@ Der **TS Profile Manager** ermöglicht die zentrale Verwaltung von Benutzerprofi
 
 | Seite | Beschreibung |
 |-------|-------------|
-| <img src="https://img.shields.io/badge/-Konfiguration-34495E?color=34495E" alt="Config"> [Konfiguration](Konfiguration) | Server/Freigaben einrichten, JSON-Datei |
-| <img src="https://img.shields.io/badge/-Verwendung-2980B9?color=2980B9" alt="Usage"> [Verwendung](Verwendung) | Hauptansicht, löschen, filtern, exportieren |
-| <img src="https://img.shields.io/badge/-Changelog-27AE60?color=27AE60" alt="Changelog"> [Changelog](CHANGELOG) | Versionshistorie |
+| [<img src="https://img.shields.io/badge/Konfiguration-34495E" alt="Konfiguration">](Konfiguration) | Server/Freigaben einrichten, JSON-Datei |
+| [<img src="https://img.shields.io/badge/Verwendung-2980B9" alt="Verwendung">](Verwendung) | Hauptansicht, löschen, filtern, exportieren |
+| [<img src="https://img.shields.io/badge/Changelog-27AE60" alt="Changelog">](CHANGELOG) | Versionshistorie |
