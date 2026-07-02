@@ -1,14 +1,12 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/Verwendung-2980B9?style=for-the-badge" alt="Verwendung">
-</p>
+# 🖥️ Verwendung
 
 ---
 
-## <img src="https://img.shields.io/badge/Hauptansicht-2D3E50" alt="Main">
+## 🖥️ Hauptansicht
 
 Nach der Konfiguration öffnet sich die Hauptansicht mit folgenden Elementen:
 
-| <img src="https://img.shields.io/badge/-Bereich-34495E?color=34495E" alt="Area"> | Beschreibung |
+| Bereich | Beschreibung |
 |---------|-------------|
 | **Kopfzeile** | Titel und Kurzbeschreibung |
 | **Pfad-Info** | Listet alle konfigurierten Freigaben auf |
@@ -20,17 +18,17 @@ Nach der Konfiguration öffnet sich die Hauptansicht mit folgenden Elementen:
 
 ---
 
-## <img src="https://img.shields.io/badge/Profile%20verwalten-27AE60" alt="Manage">
+## 👤 Profile verwalten
 
-### <img src="https://img.shields.io/badge/Ansicht%20sortieren-3498DB" alt="Sort">
+### 🔀 Ansicht sortieren
 
 Ein Klick auf eine **Spaltenüberschrift** sortiert die Tabelle auf- oder absteigend.
 
-### <img src="https://img.shields.io/badge/Nach%20Freigabe%20filtern-8E44AD" alt="Filter">
+### 🔍 Nach Freigabe filtern
 
 Über die **Filter-ComboBox** in der Toolbar kann die Ansicht auf Profile einer bestimmten Freigabe eingeschränkt werden.
 
-### <img src="https://img.shields.io/badge/Profil%20l%C3%B6schen-C0392B" alt="Delete">
+### 🗑️ Profil löschen
 
 Es gibt **drei Wege**, ein Profil zu löschen:
 
@@ -40,24 +38,24 @@ Es gibt **drei Wege**, ein Profil zu löschen:
 | **Doppelklick** | Auf ein Profil doppelklicken |
 | **Rechtsklick** | Kontextmenü > **Profil löschen** |
 
-> <img src="https://img.shields.io/badge/Wichtig-C0392B" alt="!"> Nach Bestätigung wird das Profil von **allen** konfigurierten Freigaben gelöscht – **nicht rückgängig machbar**!
+> ⚠️ **Wichtig:** Nach Bestätigung wird das Profil von **allen** konfigurierten Freigaben gelöscht – **nicht rückgängig machbar**!
 
-### <img src="https://img.shields.io/badge/CSV%20Export-16A085" alt="CSV">
+### 📤 CSV Export
 
-Der Button <kbd>CSV exportieren</kbd> erstellt eine CSV-Datei mit allen aktuell angezeigten Profilen (Name, Grösse, Pfade). Der Speicherort kann im Dateidialog gewählt werden.
+Der Button **CSV exportieren** erstellt eine CSV-Datei mit allen aktuell angezeigten Profilen (Name, Grösse, Pfade). Der Speicherort kann im Dateidialog gewählt werden.
 
 ---
 
-## <img src="https://img.shields.io/badge/Tastatur-95A5A6" alt="Keys">
+## ⌨️ Tastatur
 
 | Taste | Aktion |
 |-------|--------|
-| <kbd>Löschen</kbd> | Selektiertes Profil löschen (via Kontextmenü) |
-| <kbd>F5</kbd> | Ansicht aktualisieren |
+| `Löschen` | Selektiertes Profil löschen (via Kontextmenü) |
+| `F5` | Ansicht aktualisieren |
 
 ---
 
-## <img src="https://img.shields.io/badge/Verhalten-2C3E50" alt="Behavior">
+## ⚙️ Verhalten
 
 | Eigenschaft | Details |
 |------------|---------|
