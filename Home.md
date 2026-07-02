@@ -1,20 +1,18 @@
-<div align="center">
-  <h1> <img src="https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?logo=powershell&logoColor=white" alt="PS"> TS Profile Manager <img src="https://img.shields.io/badge/Version-1.0.1-FF6F00" alt="Version"></h1>
-  <p><b>Moderne WPF-GUI zur Verwaltung von Terminalserver-Profilen auf mehreren Freigaben</b></p>
-  <p>
-    <img src="https://img.shields.io/badge/.NET-Framework%204.5%2B-512BD4?logo=dotnet&logoColor=white" alt=".NET">
-    <img src="https://img.shields.io/badge/WPF-GUI-00C853?logo=windows&logoColor=white" alt="WPF">
-    <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
-  </p>
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/TS%20Profile%20Manager-1.0.1-2D3E50?style=for-the-badge" alt="TS Profile Manager"><br>
+  <img src="https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?logo=powershell&logoColor=white" alt="PowerShell">
+  <img src="https://img.shields.io/badge/.NET-4.5%2B-512BD4?logo=dotnet&logoColor=white" alt=".NET">
+  <img src="https://img.shields.io/badge/WPF-GUI-00C853?logo=windows&logoColor=white" alt="WPF">
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
+</p>
 
 ---
 
-## <img src="https://img.shields.io/badge/-%C3%9Cbersicht-2D3E50?color=2D3E50" alt="Übersicht">
+## <img src="https://img.shields.io/badge/%C3%9Cbersicht-2D3E50" alt="Übersicht">
 
 Der **TS Profile Manager** ermöglicht die zentrale Verwaltung von Benutzerprofilen auf Terminalservern über mehrere Netzwerkfreigaben hinweg. Die Anwendung ist als moderne **WPF-GUI** realisiert und bietet eine sortierbare, filterbare Ansicht aller Profile mit detaillierten Grösseninformationen.
 
-## <img src="https://img.shields.io/badge/-Features-2980B9?color=2980B9" alt="Features">
+## <img src="https://img.shields.io/badge/Features-2980B9" alt="Features">
 
 |  | Feature | Beschreibung |
 |--|---------|-------------|
@@ -26,15 +24,15 @@ Der **TS Profile Manager** ermöglicht die zentrale Verwaltung von Benutzerprofi
 | <img src="https://img.shields.io/badge/-6-16A085" alt="6"> | **CSV-Export** | Übersicht als CSV-Datei exportieren |
 | <img src="https://img.shields.io/badge/-7-2C3E50" alt="7"> | **Konfigurations-Persistenz** | Freigaben werden als JSON gespeichert und automatisch geladen |
 
-## <img src="https://img.shields.io/badge/-Schnellstart-E67E22?color=E67E22" alt="Schnellstart">
+## <img src="https://img.shields.io/badge/Schnellstart-E67E22" alt="Schnellstart">
 
 ```powershell
 .\TS-Profile-Manager.ps1
 ```
 
-> <img src="https://img.shields.io/badge/-Info-3498DB?color=3498DB" alt="i"> Beim ersten Start öffnet sich der Konfigurationsdialog. Nach Eingabe der Freigaben wird die Konfiguration automatisch gespeichert.
+> <img src="https://img.shields.io/badge/Info-3498DB" alt="i"> Beim ersten Start öffnet sich der Konfigurationsdialog. Nach Eingabe der Freigaben wird die Konfiguration automatisch gespeichert.
 
-## <img src="https://img.shields.io/badge/-Weiterf%C3%BChrende%20Seiten-95A5A6?color=95A5A6" alt="Pages">
+## <img src="https://img.shields.io/badge/Weiterf%C3%BChrende%20Seiten-95A5A6" alt="Pages">
 
 | Seite | Beschreibung |
 |-------|-------------|
