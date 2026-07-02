@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TS Profile Manager
 
 Willkommen im Wiki des **TS Profile Manager** – einer modernen WPF-GUI zur Verwaltung von Terminalserver-Profilen auf mehreren Freigaben.
@@ -29,3 +30,6 @@ Beim ersten Start öffnet sich der Konfigurationsdialog. Nach Eingabe der Freiga
 - [Konfiguration](Konfiguration)
 - [Verwendung](Verwendung)
 - [Changelog](CHANGELOG)
+=======
+Welcome to the TS-Profile-Manager wiki!
+>>>>>>> 8b9ff2693e800c2b08b51fb1c9f72f9d75518101
