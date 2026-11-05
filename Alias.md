@@ -15,10 +15,10 @@ Die Alias-Spalte leitet den **Benutzernamen** direkt aus dem Profilnamen ab:
 
 | Profilname | Alias |
 |------------|-------|
-| `Profile_barazi.VHDX` | `barazi` |
+| `Profile_Mustermann.VHDX` | `Mustermann` |
 | `profile_muller.VHD` | `muller` |
 | `Profile_max.mustermann.VHDX` | `max.mustermann` |
-| `barazi` | `barazi` |
+| `Mustermann` | `Mustermann` |
 | `perf.user0001` | `perf.user0001` |
 
 ## 📁 VHDX-Datei im Profilordner
@@ -27,7 +27,7 @@ Hinter dem Ordnername kann eine VHDX-Datei mit anderem Namen stecken. Beispiel:
 
 ```
 Ordner:  vhdx.user\
-Datei:   Profile_barazi.VHDX   →   Alias: barazi
+Datei:   Profile_Mustermann.VHDX   →   Alias: Mustermann
 ```
 
 Wenn der Eintragsname **nicht** `Profile_*` lautet, sucht das Skript eine `*.VHDX`-Datei im **Root** des Profilordners (zuerst Server 1, dann Server 2) und verwendet deren Namen als Quelle für die Alias-Regel. Wird keine VHDX-Datei gefunden, bleibt der Ordnernamen als Alias stehen.
@@ -36,7 +36,7 @@ Wenn der Eintragsname **nicht** `Profile_*` lautet, sucht das Skript eine `*.VHD
 
 ## 🔍 Suche
 
-Der Echtzeit-Filter in der Toolbar durchsucht **Name und Alias** – die Eingabe `barazi` findet also sowohl den Ordner `vhdx.user` als auch `Profile_barazi`-Profile.
+Der Echtzeit-Filter in der Toolbar durchsucht **Name und Alias** – die Eingabe `Mustermann` findet also sowohl den Ordner `vhdx.user` als auch `Profile_Mustermann`-Profile.
 
 ## ↕️ Sortierung
 

@@ -8,7 +8,7 @@ Kompletter Relaunch: Die WPF-Version wird durch eine schnellere WinForms-Version
 mit gleichem Design ersetzt (Datei weiterhin `TS-Profile-Manager.ps1`).
 
 - **WinForms-Neubau** mit OwnerDraw-ListView, dunklem Header und alternierenden Zeilenfarben – optisch gleich zur WPF-Version, aber deutlich performanter
-- **NEU: Alias-Spalte** (ganz links) – Benutzername aus dem Profilnamen abgeleitet: hinter `Profile_` und ohne Dateiendung (`Profile_barazi.VHDX` → `barazi`); falls der Ordner keine VHDX enthält, wird der Ordnernamen verwendet
+- **NEU: Alias-Spalte** (ganz links) – Benutzername aus dem Profilnamen abgeleitet: hinter `Profile_` und ohne Dateiendung (`Profile_Mustermann.VHDX` → `Mustermann`); falls der Ordner keine VHDX enthält, wird der Ordnernamen verwendet
 - **NEU: Mehrfachauswahl** per Strg-/Shift-Klick; Statusleiste zeigt Anzahl, Gesamtgrösse und Namen; `Entf` löscht die Auswahl, Doppelklick öffnet den Explorer
 - **NEU: Paralleles Laden** von Grösse/Zugriffsdatum über einen RunspacePool; Thread-Anzahl konfigurierbar über `$script:MaxLoadThreads` im Skriptanfang (Standard 10)
 - **NEU: Dynamisch resizable Fenster** (Standard 1300×740, Minimum 1150×620) statt fester Grösse

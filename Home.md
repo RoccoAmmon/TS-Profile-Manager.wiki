@@ -12,7 +12,7 @@ Der **TS Profile Manager** ermöglicht die zentrale Verwaltung von Benutzerprofi
 
 | # | Feature | Beschreibung |
 |---|---------|-------------|
-| 1 | **Alias-Spalte** | Benutzername direkt aus dem Profilnamen abgeleitet (z.B. `Profile_barazi.VHDX` → `barazi`) |
+| 1 | **Alias-Spalte** | Benutzername direkt aus dem Profilnamen abgeleitet (z.B. `Profile_Mustermann.VHDX` → `Mustermann`) |
 | 2 | **Multi-Freigabe** | Beliebig viele Profil- und Replika-Freigaben (ServerPairs) gleichzeitig verwalten |
 | 3 | **Mehrfachauswahl** | Mehrere Profile per Strg-/Shift-Klick markieren; Statusleiste zeigt Anzahl, Gesamtgrösse und Namen |
 | 4 | **Paralleles Laden** | Grösse und Zugriffsdatum aller Profile werden parallel abgerufen (Standard: 10 Threads) |
